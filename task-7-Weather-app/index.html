@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="sky-bg"></div>
+  <div class="clouds"></div>
+  <div class="snow hidden"></div>
+  <div class="app">
+    <div class="top-bar">
+      <h1>🌤 Weather Dashboard</h1>
+      <button id="toggleMode" class="toggle-btn glass">🌙</button>
+    </div>
+    <div class="controls">
+      <div class="search-bar glass">
+        <input type="text" id="cityInput" placeholder="Search city...">
+        <button id="searchBtn">Search</button>
+      </div>
+    </div>
+    <div id="loading" class="loading hidden">
+      <div class="spinner"></div>
+    </div>
+    <div id="weatherContainer" class="weather-container"></div>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>

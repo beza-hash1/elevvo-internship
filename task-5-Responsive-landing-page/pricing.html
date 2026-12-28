@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - NexaFlow</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="index.html" class="logo">NexaFlow</a>
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="features.html">Features</a>
+                    <a href="testimonials.html">Testimonials</a>
+                    <a href="pricing.html">Pricing</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle">
+                        <i class="fas fa-sun"></i>
+                    </button>
+                    <button class="hamburger" id="hamburgerBtn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+            <div class="mobile-nav" id="mobileMenu">
+                <a href="index.html">Home</a>
+                <a href="features.html">Features</a>
+                <a href="testimonials.html">Testimonials</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>Simple, <span class="gradient-text">Transparent</span> Pricing</h1>
+                <p>Choose the perfect plan for your team's needs. No hidden fees.</p>
+            </div>
+        </section>
+
+        <div class="pricing-toggle-container">
+            <span class="toggle-label monthly active">Monthly</span>
+            <label class="switch">
+                <input type="checkbox" id="billingToggle">
+                <span class="slider"></span>
+            </label>
+            <span class="toggle-label yearly">Yearly <span class="save-badge">Save 20%</span></span>
+        </div>
+
+        <section class="pricing-grid-full">
+            <div class="container">
+                <div class="pricing-grid-full">
+                    <div class="pricing-detailed-card">
+                        <div class="pricing-header">
+                            <h3>Starter</h3>
+                            <p>For small teams just getting started</p>
+                        </div>
+                        <div class="pricing-price">
+                            <span class="price" id="starterPrice">$29</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check-circle"></i> Up to 5 team members</li>
+                            <li><i class="fas fa-check-circle"></i> Basic analytics</li>
+                            <li><i class="fas fa-check-circle"></i> 10GB storage</li>
+                            <li><i class="fas fa-check-circle"></i> Email support</li>
+                            <li><i class="fas fa-check-circle"></i> Basic integrations</li>
+                            <li><i class="fas fa-check-circle"></i> API access</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-outline btn-block">Get Started</a>
+                    </div>
+
+                    <div class="pricing-detailed-card featured">
+                        <div class="popular-badge">Most Popular</div>
+                        <div class="pricing-header">
+                            <h3>Professional</h3>
+                            <p>For growing teams with advanced needs</p>
+                        </div>
+                        <div class="pricing-price">
+                            <span class="price" id="proPrice">$79</span>
+                            <span class="period">/month</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check-circle"></i> Unlimited team members</li>
+                            <li><i class="fas fa-check-circle"></i> Advanced analytics + AI</li>
+                            <li><i class="fas fa-check-circle"></i> 100GB storage</li>
+                            <li><i class="fas fa-check-circle"></i> Priority 24/7 support</li>
+                            <li><i class="fas fa-check-circle"></i> All integrations</li>
+                            <li><i class="fas fa-check-circle"></i> SSO & advanced security</li>
+                            <li><i class="fas fa-check-circle"></i> Custom reporting</li>
+                            <li><i class="fas fa-check-circle"></i> Audit logs</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary btn-block">Start Free Trial</a>
+                    </div>
+
+                    <div class="pricing-detailed-card">
+                        <div class="pricing-header">
+                            <h3>Enterprise</h3>
+                            <p>For large organizations with custom needs</p>
+                        </div>
+                        <div class="pricing-price">
+                            <span class="price" id="enterprisePrice">Custom</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fas fa-check-circle"></i> Custom team size</li>
+                            <li><i class="fas fa-check-circle"></i> Enterprise analytics</li>
+                            <li><i class="fas fa-check-circle"></i> Unlimited storage</li>
+                            <li><i class="fas fa-check-circle"></i> 24/7 dedicated support</li>
+                            <li><i class="fas fa-check-circle"></i> Custom integrations</li>
+                            <li><i class="fas fa-check-circle"></i> Custom contracts</li>
+                            <li><i class="fas fa-check-circle"></i> Dedicated account manager</li>
+                            <li><i class="fas fa-check-circle"></i> On-premise option</li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-outline btn-block">Contact Sales</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="container">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <h4>Can I change plans later?</h4>
+                        <p>Yes, you can upgrade or downgrade your plan at any time. Changes take effect immediately and we'll prorate the difference.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Is there a free trial?</h4>
+                        <p>Yes! All paid plans come with a 14-day free trial. No credit card required to start.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>What payment methods do you accept?</h4>
+                        <p>We accept all major credit cards, PayPal, and bank transfers for enterprise plans. Invoices can be paid annually or monthly.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Can I cancel anytime?</h4>
+                        <p>Absolutely. You can cancel your subscription at any time with no questions asked. No hidden fees or cancellation charges.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Do you offer discounts for non-profits?</h4>
+                        <p>Yes, we offer special pricing for non-profit organizations and educational institutions. Please contact our sales team for details.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Is my data secure?</h4>
+                        <p>We use bank-level encryption and follow industry best practices. All plans include enterprise-grade security features.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Still Have Questions?</h2>
+                    <p>Our team is here to help you find the perfect plan for your needs.</p>
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn btn-primary btn-large">Contact Us</a>
+                        <a href="#" class="btn btn-outline btn-large" onclick="openDemoModal()">Watch Demo</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">NexaFlow</a>
+                    <p>Intelligent workflow automation for modern teams. Built with ❤️ in San Francisco.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-slack"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Product</h4>
+                        <a href="features.html">Features</a>
+                        <a href="pricing.html">Pricing</a>
+                        <a href="#">Integrations</a>
+                        <a href="#">Changelog</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <a href="#">About</a>
+                        <a href="testimonials.html">Testimonials</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="#">Careers</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Resources</h4>
+                        <a href="#">Blog</a>
+                        <a href="#">Documentation</a>
+                        <a href="#">Support</a>
+                        <a href="#">Status</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 NexaFlow. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <div class="modal" id="demoModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeDemoModal()">&times;</button>
+            <h2>Watch NexaFlow in Action</h2>
+            <div class="video-placeholder">
+                <i class="fas fa-play-circle"></i>
+                <p>Demo video would play here</p>
+                <small>Get a 5-minute overview of key features</small>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
